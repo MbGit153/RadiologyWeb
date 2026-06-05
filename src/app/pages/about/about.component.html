@@ -1,0 +1,119 @@
+<section class="about-hero py-5">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6" data-aos="fade-right">
+        <span class="text-primary fw-semibold">About Our Hospital</span>
+        <h2 class="mt-3">A leading radiology center built for accurate diagnosis and trusted care.</h2>
+        <p class="text-muted">We combine premium infrastructure, a compassionate team, and modern imaging solutions to support every patient journey.</p>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="glass-card p-4">
+          <img [src]="heroImage" alt="Radiology center overview" class="rounded-4" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about-values py-5 bg-light" data-aos="fade-up">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="glass-card p-4 h-100">
+          <h4>Our Mission</h4>
+          <p class="text-muted">To provide safe, advanced diagnostic care with transparency, empathy, and excellence.</p>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="glass-card p-4 h-100">
+          <h4>Our Vision</h4>
+          <p class="text-muted">To be the most trusted radiology partner for clinicians and patients in every community.</p>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="glass-card p-4 h-100">
+          <h4>Core Values</h4>
+          <p class="text-muted">Integrity, accuracy, human care, innovation, and continuous support.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about-metrics py-5" data-aos="fade-up">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="glass-card p-4 text-center h-100 card-hover">
+          <h3 class="display-6 text-primary mb-2">20+</h3>
+          <p class="text-muted mb-0">Years of advanced radiology care.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="glass-card p-4 text-center h-100 card-hover">
+          <h3 class="display-6 text-primary mb-2">15k+</h3>
+          <p class="text-muted mb-0">Imaging procedures delivered with precision.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="glass-card p-4 text-center h-100 card-hover">
+          <h3 class="display-6 text-primary mb-2">98%</h3>
+          <p class="text-muted mb-0">Patient satisfaction from seamless care journeys.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="timeline-section py-5" data-aos="fade-up">
+  <div class="container">
+    <div class="section-title text-center">
+      <span class="text-primary fw-semibold">Our Journey</span>
+      <h2>Operating with excellence for more than two decades.</h2>
+    </div>
+    <div class="timeline mt-5">
+      <div class="timeline-line"></div>
+      <div class="row gy-4">
+        <div class="col-md-6" *ngFor="let step of timeline; let i = index" [class.timeline-left]="i % 2 === 0" [class.timeline-right]="i % 2 !== 0">
+          <div class="timeline-item glass-card p-4">
+            <span class="timeline-year">{{ step.year }}</span>
+            <h5>{{ step.title }}</h5>
+            <p class="text-muted">{{ step.description }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="team-section py-5 bg-light" data-aos="fade-up">
+  <div class="container">
+    <div class="section-title text-center">
+      <span class="text-primary fw-semibold">Management Team</span>
+      <h2>Leading radiology with experience and compassion.</h2>
+    </div>
+    <div class="row g-4 mt-4">
+      <div class="col-md-4">
+        <div class="glass-card p-4 text-center card-hover">
+          <img [src]="teamPhotos.lead" alt="Radiology department head" class="rounded-circle mb-3" width="120" height="120">
+          <h5>Dr. Amelia Ross</h5>
+          <p class="text-muted">Chief Radiologist</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="glass-card p-4 text-center card-hover">
+          <img [src]="teamPhotos.operations" alt="Radiology operations director" class="rounded-circle mb-3" width="120" height="120">
+          <h5>Michael Stone</h5>
+          <p class="text-muted">Operations Director</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="glass-card p-4 text-center card-hover">
+          <img [src]="teamPhotos.patientServices" alt="Patient services lead" class="rounded-circle mb-3" width="120" height="120">
+          <h5>Sophia Patel</h5>
+          <p class="text-muted">Patient Services Lead</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

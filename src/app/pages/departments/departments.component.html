@@ -1,0 +1,25 @@
+<section class="departments-hero py-5">
+  <div class="container" data-aos="fade-up">
+    <div class="section-title text-center">
+      <span class="text-primary fw-semibold">Departments</span>
+      <h2>Specialized imaging departments built for healthcare precision</h2>
+    </div>
+    <div class="row g-4 mt-4">
+      <div class="col-md-6 col-xl-4" *ngFor="let department of departments" data-aos="fade-up">
+        <div class="glass-card p-3 h-100 department-card card-hover">
+          <img [src]="department.image" [alt]="department.title" class="rounded-4 department-image" />
+          <div class="p-4">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <span class="dept-icon bg-secondary-soft text-secondary rounded-circle d-inline-flex align-items-center justify-content-center">
+                <span class="material-icons">{{ department.icon }}</span>
+              </span>
+              <h5 class="mb-0">{{ department.title }}</h5>
+            </div>
+            <p class="text-muted">{{ department.description }}</p>
+            <a routerLink="/appointment" class="text-primary fw-semibold">Explore Department →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

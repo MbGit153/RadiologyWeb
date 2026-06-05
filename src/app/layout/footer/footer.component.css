@@ -1,0 +1,91 @@
+.footer-shell {
+  background: linear-gradient(180deg, rgba(255, 169, 77, 0.16), rgba(255, 222, 191, 0.12));
+  box-shadow: 0 24px 60px rgba(255, 140, 0, 0.1);
+  border-radius: 2rem;
+  padding: 2rem;
+}
+
+.footer-shell h4,
+.footer-shell h6 {
+  color: #1F2937;
+  margin-bottom: 1rem;
+}
+
+.footer-card {
+  border: 1px solid rgba(255, 140, 0, 0.16);
+  background: rgba(255, 255, 255, 0.95);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.footer-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 28px 70px rgba(255, 140, 0, 0.14);
+}
+
+.footer-contact {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  color: var(--muted);
+}
+
+.footer-list a {
+  display: block;
+  color: #1F2937;
+  margin-bottom: 0.7rem;
+  transition: color 180ms ease, transform 180ms ease;
+}
+
+.footer-list a:hover {
+  color: var(--primary);
+  transform: translateX(4px);
+}
+
+.newsletter-form input {
+  border-radius: 1.2rem;
+  border: 1px solid rgba(255, 140, 0, 0.22);
+  padding: 1rem 1rem;
+  box-shadow: inset 0 0 0 1px rgba(255, 140, 0, 0.04);
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.newsletter-form input:focus {
+  outline: none;
+  border-color: #FF8C00;
+  box-shadow: 0 0 0 0.2rem rgba(255, 140, 0, 0.16);
+}
+
+.newsletter-form .btn-primary {
+  background: linear-gradient(135deg, #FFA94D, #FF8C00);
+  border: none;
+  box-shadow: 0 16px 28px rgba(255, 140, 0, 0.2);
+  border-radius: 1rem;
+}
+
+.newsletter-form .btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 20px 30px rgba(255, 140, 0, 0.24);
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-right: 0.75rem;
+  border-radius: 50%;
+  background: rgba(255, 140, 0, 0.16);
+  color: #FF8C00;
+  font-weight: 700;
+  transition: transform 180ms ease, background 180ms ease;
+}
+
+.social-links a:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 140, 0, 0.24);
+}
+
+.footer-bottom {
+  color: #7A5846;
+}

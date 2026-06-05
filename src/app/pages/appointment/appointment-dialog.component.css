@@ -1,0 +1,43 @@
+.appointment-dialog-content {
+  min-width: 0;
+  padding: 1rem 1rem 1.25rem;
+}
+
+.dialog-header {
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.dialog-header h5 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.dialog-header p {
+  margin: 0.25rem 0 0;
+  font-size: 0.95rem;
+  color: #6B7280;
+}
+
+.mat-form-field {
+  margin-bottom: 0.85rem;
+}
+
+button[mat-flat-button] {
+  min-width: 0;
+  padding: 0.9rem 1rem;
+}
+
+@media (max-width: 700px) {
+  .appointment-dialog-content {
+    padding: 0.85rem 0.85rem 1rem;
+  }
+
+  .dialog-header {
+    margin-bottom: 0.6rem;
+  }
+
+  .mat-form-field {
+    margin-bottom: 0.7rem;
+  }
+}

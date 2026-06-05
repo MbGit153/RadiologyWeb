@@ -1,0 +1,8 @@
+<div class="app-shell">
+  <app-header></app-header>
+  <main class="main-content page-container" [@routeAnimation]>
+    <router-outlet></router-outlet>
+  </main>
+  <app-footer></app-footer>
+  <app-scroll-top *ngIf="showScrollTop" (scrollUp)="scrollToTop()"></app-scroll-top>
+</div>

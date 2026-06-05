@@ -1,0 +1,37 @@
+<section class="testimonials-hero py-5">
+  <div class="container" data-aos="fade-up">
+    <div class="section-title text-center">
+      <span class="text-primary fw-semibold">Testimonials</span>
+      <h2>Patients share their care experience at RadiaCare</h2>
+    </div>
+    <div class="row align-items-center gy-4 mt-4 testimonial-header">
+      <div class="col-lg-8">
+        <p class="text-muted">Our patients praise the confidence, clarity, and compassionate care they receive during every imaging visit.</p>
+      </div>
+      <div class="col-lg-4" data-aos="fade-left">
+        <div class="testimonial-stats glass-card p-4 text-center">
+          <h3 class="display-6 text-primary mb-1">4.9/5</h3>
+          <p class="mb-0">Average patient rating</p>
+          <div class="rating text-warning mt-2">★★★★★</div>
+        </div>
+      </div>
+    </div>
+    <div class="row g-4 mt-4">
+      <div class="col-md-4" *ngFor="let testimonial of testimonials" data-aos="fade-up">
+        <div class="glass-card testimonial-card p-4 card-hover">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <img [src]="testimonial.image" [alt]="testimonial.name" class="testimonial-avatar rounded-circle" />
+            <div>
+              <h5 class="mb-0">{{ testimonial.name }}</h5>
+              <p class="text-muted small mb-0">{{ testimonial.title }}</p>
+            </div>
+          </div>
+          <p class="text-muted">"{{ testimonial.quote }}"</p>
+          <div class="rating text-warning mt-3">
+            <span *ngFor="let star of [].constructor(testimonial.rating)">★</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

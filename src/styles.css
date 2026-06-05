@@ -1,0 +1,473 @@
+@import "~bootstrap/dist/css/bootstrap.min.css";
+@import "~@angular/material/prebuilt-themes/indigo-pink.css";
+@import "~aos/dist/aos.css";
+
+:root {
+  --primary: #FFA94D;
+  --secondary: #FF8C00;
+  --surface: #FFFFFF;
+  --surface-alt: #FFF7ED;
+  --text: #1F2937;
+  --muted: #7A5846;
+  --shadow-soft: 0 24px 60px rgba(34, 50, 84, 0.08);
+  --border-soft: rgba(255, 140, 0, 0.16);
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top left, rgba(255, 169, 77, 0.14), transparent 20%),
+              radial-gradient(circle at bottom right, rgba(255, 140, 0, 0.12), transparent 22%),
+              linear-gradient(180deg, #FFF8F1 0%, #FFFDF8 32%, #FFFFFF 100%);
+  background-attachment: fixed;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container-fluid, .container {
+  max-width: 1280px;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 140, 0, 0.22);
+  box-shadow: 0 24px 70px rgba(255, 140, 0, 0.14);
+}
+
+.mat-flat-button.mat-primary,
+.mat-raised-button.mat-primary {
+  background: linear-gradient(135deg, #FFA94D, #FF8C00) !important;
+  color: #fff !important;
+  box-shadow: 0 16px 28px rgba(255, 140, 0, 0.18);
+}
+
+.mat-stroked-button.mat-primary {
+  border-color: rgba(255, 140, 0, 0.35) !important;
+  color: #FF8C00 !important;
+}
+
+.mat-form-field.mat-focused .mat-form-field-ripple {
+  background-color: #FFA94D !important;
+}
+
+.mat-form-field-appearance-outline .mat-form-field-outline {
+  color: rgba(255, 140, 0, 0.4);
+}
+
+.form-control,
+input[type="email"],
+input[type="text"],
+input[type="tel"],
+textarea,
+select {
+  border-radius: 1.2rem;
+  border: 1px solid rgba(255, 140, 0, 0.18);
+  box-shadow: inset 0 0 0 1px rgba(255, 140, 0, 0.04);
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.form-control:focus,
+input[type="email"]:focus,
+input[type="text"]:focus,
+input[type="tel"]:focus,
+textarea:focus,
+select:focus {
+  border-color: #FF8C00;
+  box-shadow: 0 0 0 0.2rem rgba(255, 140, 0, 0.15);
+  outline: none;
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #FFA94D, #FF8C00);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 18px 32px rgba(255, 140, 0, 0.2);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  transform: translateY(-1px);
+  box-shadow: 0 22px 36px rgba(255, 140, 0, 0.24);
+}
+
+.section-title {
+  margin-bottom: 2rem;
+}
+
+.section-title h2 {
+  font-size: clamp(2rem, 2.8vw, 3rem);
+  margin-bottom: 0.5rem;
+}
+
+.section-title p {
+  color: var(--muted);
+}
+
+.section-title span {
+  color: var(--primary);
+}
+
+.hero-section,
+.about-hero,
+.services-hero,
+.doctors-hero,
+.departments-hero,
+.faq-hero,
+.contact-hero,
+.testimonials-hero,
+.appointment-hero,
+.gallery-hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(255, 169, 77, 0.16), rgba(255, 140, 0, 0.02));
+  border-radius: 2rem;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.hero-section::before,
+.about-hero::before,
+.services-hero::before,
+.doctors-hero::before,
+.departments-hero::before,
+.faq-hero::before,
+.contact-hero::before,
+.testimonials-hero::before,
+.appointment-hero::before,
+.gallery-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 20% 20%, rgba(255, 169, 77, 0.16), transparent 24%),
+                    radial-gradient(circle at 80% 30%, rgba(255, 140, 0, 0.11), transparent 18%),
+                    radial-gradient(circle at 40% 80%, rgba(255, 169, 77, 0.08), transparent 20%);
+  pointer-events: none;
+}
+
+.hero-section > *,
+.about-hero > *,
+.services-hero > *,
+.doctors-hero > *,
+.departments-hero > *,
+.faq-hero > *,
+.contact-hero > *,
+.testimonials-hero > *,
+.appointment-hero > *,
+.gallery-hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+.cta-gradient {
+  background: linear-gradient(135deg, rgba(255,169,77,0.18), rgba(255,140,0,0.18));
+}
+
+.hero-figure {
+  border-radius: 2rem;
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+}
+
+.hero-figure img,
+.service-image,
+.department-image,
+.doctor-avatar,
+.gallery-card img {
+  width: 50%;
+  display: block;
+}
+
+.card-hover {
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 32px 80px rgba(255, 140, 0, 0.18);
+}
+
+.interactive-button {
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.interactive-button:hover {
+  transform: translateY(-2px);
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #FFA94D, #FF8C00);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.service-icon,
+.service-chip,
+.dept-icon {
+  width: 56px;
+  height: 56px;
+  font-size: 24px;
+}
+
+.scroll-top {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(145deg, #FFA94D, #FF8C00);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 18px 40px rgba(255, 140, 0, 0.22);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  z-index: 50;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 999px;
+  padding: 0.55rem 1rem;
+  background: rgba(255, 169, 77, 0.12);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.hero-shape {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.25;
+}
+
+.hero-shape.one {
+  width: 140px;
+  height: 140px;
+  background: rgba(30, 136, 229, 0.14);
+  top: -20px;
+  right: 20px;
+}
+
+.hero-shape.two {
+  width: 100px;
+  height: 100px;
+  background: rgba(255, 169, 77, 0.14);
+  bottom: -20px;
+  left: 20px;
+}
+
+.hero-preview {
+  position: relative;
+}
+
+@media (max-width: 991px) {
+  .section-title h2 {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-figure,
+  .glass-card {
+    border-radius: 1.25rem;
+  }
+
+  .service-icon,
+  .service-chip,
+  .dept-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .card-hover:hover {
+    transform: none;
+  }
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Appointment dialog adjustments: top-aligned and colorful */
+.appointment-dialog .mat-mdc-dialog-container,
+.appointment-dialog .mat-dialog-container {
+  max-height: calc(100vh - 48px) !important;
+  width: min(720px, 95vw) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+  border-radius: 1.8rem !important;
+  background: linear-gradient(180deg, #fff7ed, #fff1d8);
+  box-shadow: 0 32px 80px rgba(23, 64, 110, 0.18);
+  border: 1px solid rgba(255, 168, 59, 0.2);
+}
+
+.appointment-dialog .appointment-dialog-scroll {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-height: calc(100vh - 68px);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 1.2rem 1.2rem 1.5rem;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 1.8rem;
+}
+
+.appointment-dialog .dialog-header {
+  margin-bottom: 0.65rem;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.appointment-dialog .dialog-header h5 {
+  margin: 0;
+  color: #d76204;
+  font-size: 1.28rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 2px rgba(217, 98, 4, 0.18);
+}
+
+.appointment-dialog .dialog-header p {
+  margin: 0.15rem 0 0;
+  color: #5c5f75;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.appointment-dialog .appointment-card {
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(255, 169, 62, 0.18);
+  box-shadow: 0 16px 40px rgba(255, 137, 0, 0.08);
+}
+
+.appointment-dialog .appointment-card h4 {
+  margin-bottom: 0.85rem;
+  font-size: 1.05rem;
+  color: #24345f;
+}
+
+.appointment-dialog .mat-form-field {
+  margin-bottom: 0.75rem;
+}
+
+.appointment-dialog .mat-form-field-appearance-outline .mat-form-field-outline {
+  color: rgba(255, 150, 0, 0.35);
+}
+
+.appointment-dialog .mat-form-field.mat-focused .mat-form-field-outline {
+  color: #ff8c00 !important;
+}
+
+.appointment-dialog .mat-form-field.mat-focused .mat-form-field-label {
+  color: #ff7a00 !important;
+}
+
+.appointment-dialog button[mat-flat-button] {
+  min-width: 0;
+  padding: 0.95rem 1.2rem;
+  background: linear-gradient(135deg, #ffaa4f, #ff7a00) !important;
+  color: #fff !important;
+  box-shadow: 0 16px 32px rgba(255, 132, 0, 0.18);
+}
+
+.appointment-dialog button[mat-flat-button]:hover {
+  background: linear-gradient(135deg, #ffd07f, #ff8d00) !important;
+}
+
+.appointment-dialog button[mat-icon-button] {
+  width: 42px;
+  height: 42px;
+  background: linear-gradient(135deg, rgba(255, 154, 46, 0.18), rgba(255, 115, 0, 0.28));
+  color: #d94f00;
+  border: 1px solid rgba(255, 125, 20, 0.22);
+  box-shadow: 0 10px 24px rgba(255, 133, 28, 0.16);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.appointment-dialog button[mat-icon-button]:hover {
+  transform: translateY(-1px);
+  background: linear-gradient(135deg, rgba(255, 147, 47, 0.28), rgba(255, 112, 0, 0.42));
+  box-shadow: 0 16px 28px rgba(255, 131, 37, 0.22);
+}
+
+.appointment-dialog .mat-form-field-infix {
+  min-height: 2.75rem;
+}
+
+@media (max-width: 720px) {
+  .appointment-dialog .mat-mdc-dialog-container,
+  .appointment-dialog .mat-dialog-container {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    border-radius: 0 !important;
+  }
+
+  .appointment-dialog .appointment-dialog-scroll {
+    max-height: calc(100vh - 48px);
+    padding: 0.9rem 0.9rem 1rem;
+  }
+}
+
+.appointment-dialog .dialog-header {
+  margin-bottom: 0.5rem;
+}
+
+.appointment-dialog button[mat-icon-button] {
+  width: 40px;
+  height: 40px;
+}
+
+@media (max-height: 900px) {
+  .appointment-dialog .appointment-dialog-scroll {
+    max-height: calc(100vh - 56px);
+  }
+}
+
+@media (max-width: 640px) {
+  .appointment-dialog .mat-mdc-dialog-container,
+  .appointment-dialog .mat-dialog-container {
+    width: 100vw !important;
+    margin: 0 !important;
+    max-width: 100vw !important;
+    border-radius: 0 !important;
+  }
+
+  .appointment-dialog .appointment-dialog-scroll {
+    padding: 0.5rem;
+  }
+}
+

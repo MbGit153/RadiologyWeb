@@ -1,0 +1,23 @@
+<section class="gallery-hero py-5">
+  <div class="container" data-aos="fade-up">
+    <div class="section-title text-center">
+      <span class="text-primary fw-semibold">Gallery</span>
+      <h2>Visual tour of our radiology center and medical equipment</h2>
+      <p class="text-muted mx-auto" style="max-width: 680px;">Browse images of our diagnostic suites, imaging equipment, clinical team, and patient-focused spaces.</p>
+    </div>
+    <div class="category-filter d-flex flex-wrap justify-content-center gap-2 mt-4">
+      <button *ngFor="let category of categories" type="button" class="btn btn-outline-primary" [class.active]="category === selectedCategory" (click)="selectedCategory = category">{{ category }}</button>
+    </div>
+    <div class="row g-4 mt-4">
+      <div class="col-lg-4" *ngFor="let item of filteredGallery" data-aos="zoom-in">
+        <div class="glass-card gallery-card card-hover">
+          <img [src]="item.image" [alt]="item.title" class="rounded-4 mb-3" />
+          <div class="p-3">
+            <h5>{{ item.title }}</h5>
+            <p class="text-muted mb-0">{{ item.category }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

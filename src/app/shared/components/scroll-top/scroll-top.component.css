@@ -1,0 +1,16 @@
+.scroll-top {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: none;
+  color: #ffffff;
+  background: linear-gradient(135deg, #FFA94D, #1E88E5);
+  box-shadow: 0 20px 35px rgba(34, 50, 84, 0.18);
+  cursor: pointer;
+}
+
+.material-icons {
+  font-size: 20px;
+}

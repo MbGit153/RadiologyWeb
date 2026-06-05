@@ -1,0 +1,61 @@
+.hero-section {
+  position: relative;
+}
+
+.hero-badge {
+  font-size: 0.88rem;
+  letter-spacing: 0.04em;
+}
+
+.hero-figure {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 420px;
+}
+
+.why-choose .glass-card,
+.featured-services .glass-card,
+.preview-panels .glass-card,
+.faq-preview .glass-card,
+.statistics .glass-card {
+  border-radius: 1.6rem;
+}
+
+.hero-preview img {
+  border-radius: 1.6rem;
+  box-shadow: var(--shadow-soft);
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+.hero-section .glass-card,
+.hero-preview .glass-card,
+.featured-services .glass-card,
+.why-choose .glass-card,
+.faq-preview .glass-card {
+  min-height: 180px;
+}
+
+@media (max-width: 991px) {
+  .hero-section {
+    padding-top: 3rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-section .hero-badge,
+  .hero-section .display-5 {
+    text-align: center;
+  }
+
+  .hero-section .d-flex {
+    justify-content: center;
+  }
+}

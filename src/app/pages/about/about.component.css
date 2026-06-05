@@ -1,0 +1,71 @@
+.about-hero {
+  padding-top: 4rem;
+}
+
+.about-values .glass-card,
+.team-section .glass-card,
+.timeline-item,
+.about-metrics .glass-card {
+  border-radius: 1.4rem;
+}
+
+.about-metrics .glass-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-metrics .glass-card:hover {
+  transform: translateY(-4px);
+}
+
+.timeline {
+  position: relative;
+}
+
+.timeline-line {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: calc(100% - 40px);
+  background: rgba(255, 169, 77, 0.18);
+}
+
+.timeline-item {
+  position: relative;
+  min-height: 160px;
+}
+
+.timeline-year {
+  display: inline-flex;
+  padding: 0.4rem 0.8rem;
+  background: rgba(30, 136, 229, 0.1);
+  color: #1E88E5;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+.timeline-left {
+  padding-right: 2rem;
+}
+
+.timeline-right {
+  padding-left: 2rem;
+}
+
+.timeline-left .timeline-item,
+.timeline-right .timeline-item {
+  border-radius: 1.4rem;
+}
+
+@media (max-width: 991px) {
+  .timeline-line {
+    left: 14px;
+    transform: none;
+  }
+
+  .timeline-left,
+  .timeline-right {
+    padding: 0;
+  }
+}

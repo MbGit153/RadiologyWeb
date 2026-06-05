@@ -1,0 +1,52 @@
+<footer class="footer-shell py-5">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-lg-4">
+        <div class="footer-card glass-card p-4">
+          <h4>About RadiaCare</h4>
+          <p>Premium radiology and diagnostic services guided by expert specialists, advanced technology, and patient-first care.</p>
+          <div class="footer-contact">
+            <span>+1 800 123 4567</span>
+            <span>contact@radiacare.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-2 col-sm-6">
+        <div class="footer-list">
+          <h6>Quick Links</h6>
+          <a routerLink="/about">About Us</a>
+          <a routerLink="/services">Services</a>
+          <a routerLink="/doctors">Doctors</a>
+          <a routerLink="/appointment">Appointment</a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-sm-6">
+        <div class="footer-list">
+          <h6>Services</h6>
+          <a routerLink="/services">MRI Scan</a>
+          <a routerLink="/services">CT Scan</a>
+          <a routerLink="/services">Ultrasound</a>
+          <a routerLink="/departments">Departments</a>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="footer-card glass-card p-4 h-100">
+          <h6>Newsletter</h6>
+          <p>Subscribe for updates on new diagnostic technology and patient care guidance.</p>
+          <form class="newsletter-form d-flex flex-column gap-3" (submit)="$event.preventDefault()">
+            <input class="form-control" type="email" placeholder="Enter your email" aria-label="Newsletter email">
+            <button class="btn btn-primary btn-lg" type="submit">Subscribe</button>
+          </form>
+          <div class="social-links mt-4">
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="Twitter">TW</a>
+            <a href="#" aria-label="LinkedIn">LN</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom text-center mt-5 pt-3 border-top">
+      <p>© 2026 RadiaCare Radiology Center. Designed for premium healthcare experiences.</p>
+    </div>
+  </div>
+</footer>

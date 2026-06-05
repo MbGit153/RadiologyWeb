@@ -1,0 +1,31 @@
+<mat-toolbar class="app-toolbar" color="transparent">
+  <div class="toolbar-inner container-fluid d-flex align-items-center justify-content-between">
+    <a routerLink="/" class="brand-logo d-flex align-items-center">
+      <!-- <span class="brand-mark">R</span> -->
+      <div>
+        <h1 class="brand-text">RadiaCare</h1>
+      </div>
+    </a>
+
+    <nav class="nav-links d-none d-lg-flex align-items-center" role="tablist">
+      <a routerLink="/" routerLinkActive="active-link" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+      <a routerLink="/about" routerLinkActive="active-link" class="tab-link" role="tab">About Us</a>
+      <a routerLink="/services" routerLinkActive="active-link" class="tab-link" role="tab">Services</a>
+      <a routerLink="/doctors" routerLinkActive="active-link" class="tab-link" role="tab">Doctors</a>
+      <a routerLink="/departments" routerLinkActive="active-link" class="tab-link" role="tab">Departments</a>
+      <a routerLink="/testimonials" routerLinkActive="active-link" class="tab-link" role="tab">Testimonials</a>
+      <a routerLink="/faq" routerLinkActive="active-link" class="tab-link" role="tab">FAQ</a>
+      <a routerLink="/contact" routerLinkActive="active-link" class="tab-link" role="tab">Contact</a>
+    </nav>
+
+    <div class="action-group d-none d-lg-flex align-items-center gap-2">
+      <!-- <a mat-stroked-button color="primary" href="tel:+18001234567">Call Now</a> -->
+      <button mat-flat-button color="primary" (click)="openAppointment()">Book Appointment</button>
+    </div>
+
+    <button mat-icon-button class="mobile-menu d-lg-none" aria-label="Open menu" (click)="menuOpen = !menuOpen">
+      <mat-icon>{{ menuOpen ? 'close' : 'menu' }}</mat-icon>
+    </button>
+  </div>
+</mat-toolbar>
+<app-sidebar [open]="menuOpen" (closeSidebar)="menuOpen = false"></app-sidebar>

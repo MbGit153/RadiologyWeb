@@ -1,0 +1,23 @@
+.faq-hero {
+  padding-top: 3rem;
+}
+
+mat-expansion-panel {
+  border-radius: 1.2rem;
+  margin-bottom: 1rem;
+  box-shadow: var(--shadow-soft);
+}
+
+mat-expansion-panel-header {
+  min-height: 64px;
+}
+
+mat-panel-title {
+  font-weight: 600;
+}
+
+@media (max-width: 767px) {
+  .faq-hero {
+    padding-top: 2rem;
+  }
+}

@@ -1,0 +1,28 @@
+<section class="doctors-hero py-5">
+  <div class="container" data-aos="fade-up">
+    <div class="section-title text-center">
+      <span class="text-primary fw-semibold">Our Doctors</span>
+      <h2>Meet the radiology experts leading every diagnosis.</h2>
+    </div>
+    <div class="row g-4 mt-4">
+      <div class="col-md-6 col-xl-3" *ngFor="let doctor of doctors" data-aos="fade-up">
+        <div class="glass-card doctor-card h-100 card-hover">
+          <img [src]="doctor.image" [alt]="doctor.name" class="rounded-4 doctor-avatar" />
+          <div class="p-4">
+            <h5>{{ doctor.name }}</h5>
+            <p class="text-muted mb-1">{{ doctor.title }}</p>
+            <p class="text-primary small mb-2">{{ doctor.specialty }}</p>
+            <p class="text-muted">{{ doctor.bio }}</p>
+            <div class="doctor-meta d-flex justify-content-between text-muted mt-3">
+              <span>{{ doctor.experience }} exp.</span>
+              <div class="social-icons">
+                <a href="#" aria-label="Twitter">TW</a>
+                <a href="#" aria-label="LinkedIn">IN</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

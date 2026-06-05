@@ -1,0 +1,29 @@
+<div class="drawer-backdrop" [class.visible]="open" (click)="closeSidebar.emit()"></div>
+<div class="drawer-panel" [class.open]="open">
+  <div class="drawer-header d-flex align-items-center justify-content-between">
+    <div>
+      <h4>Menu</h4>
+      <p>Quick navigation for your care</p>
+    </div>
+    <button mat-icon-button aria-label="Close menu" (click)="closeSidebar.emit()">
+      <mat-icon>close</mat-icon>
+    </button>
+  </div>
+
+  <nav class="drawer-links">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="closeSidebar.emit()">Home</a>
+    <a routerLink="/about" routerLinkActive="active" (click)="closeSidebar.emit()">About Us</a>
+    <a routerLink="/services" routerLinkActive="active" (click)="closeSidebar.emit()">Services</a>
+    <a routerLink="/doctors" routerLinkActive="active" (click)="closeSidebar.emit()">Doctors</a>
+    <a routerLink="/departments" routerLinkActive="active" (click)="closeSidebar.emit()">Departments</a>
+    <a routerLink="/testimonials" routerLinkActive="active" (click)="closeSidebar.emit()">Testimonials</a>
+    <a routerLink="/faq" routerLinkActive="active" (click)="closeSidebar.emit()">FAQ</a>
+    <a routerLink="/appointment" routerLinkActive="active" (click)="closeSidebar.emit()">Appointment</a>
+    <a routerLink="/contact" routerLinkActive="active" (click)="closeSidebar.emit()">Contact</a>
+  </nav>
+
+  <div class="drawer-actions mt-4">
+    <a mat-flat-button color="primary" href="tel:+18001234567">Call Now</a>
+    <button mat-stroked-button color="primary" (click)="openAppointment()">Book Appointment</button>
+  </div>
+</div>

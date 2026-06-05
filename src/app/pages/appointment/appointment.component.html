@@ -1,0 +1,102 @@
+<div class="appointment-dialog-scroll">
+  <section class="appointment-hero py-5">
+    <div class="container" data-aos="fade-up">
+      <div class="dialog-header d-flex justify-content-end mb-2">
+        <button mat-icon-button aria-label="Close" (click)="close()">
+          <mat-icon>close</mat-icon>
+        </button>
+      </div>
+      <div class="section-title text-center">
+      <span class="text-primary fw-semibold">Appointment Booking</span>
+      <h2>Schedule your radiology consultation with ease</h2>
+      <p class="text-muted mx-auto" style="max-width: 720px;">Use our secure appointment form to reserve a time with our radiology experts without backend integration.</p>
+    </div>
+    <div class="row align-items-center g-4 mt-4">
+      <div class="col-lg-6" data-aos="fade-right">
+        <mat-card class="appointment-card glass-card p-4 h-100">
+          <h4 class="mb-4">Book Your Scan</h4>
+          <form [formGroup]="appointmentForm" (ngSubmit)="submit()" class="row g-4">
+            <div class="col-md-6">
+              <mat-form-field appearance="outline" class="w-100">
+                <mat-label>Full Name</mat-label>
+                <input matInput formControlName="fullName" placeholder="Jane Doe" required>
+                <mat-error *ngIf="appointmentForm.get('fullName')?.invalid">Name is required.</mat-error>
+              </mat-form-field>
+            </div>
+            <div class="col-md-6">
+              <mat-form-field appearance="outline" class="w-100">
+                <mat-label>Mobile Number</mat-label>
+                <input matInput formControlName="phone" placeholder="+1 800 123 4567" required>
+                <mat-error *ngIf="appointmentForm.get('phone')?.invalid">Enter a valid phone number.</mat-error>
+              </mat-form-field>
+            </div>
+            <div class="col-md-6">
+              <mat-form-field appearance="outline" class="w-100">
+                <mat-label>Email Address</mat-label>
+                <input matInput formControlName="email" placeholder="jane@example.com" required>
+                <mat-error *ngIf="appointmentForm.get('email')?.invalid">Enter a valid email.</mat-error>
+              </mat-form-field>
+            </div>
+            <div class="col-md-6">
+              <mat-form-field appearance="outline" class="w-100">
+                <mat-label>Appointment Date</mat-label>
+                <input matInput [matDatepicker]="picker" formControlName="date" placeholder="Choose a date" required>
+                <mat-datepicker-toggle matSuffix [for]="picker"></mat-datepicker-toggle>
+                <mat-datepicker #picker></mat-datepicker>
+                <mat-error *ngIf="appointmentForm.get('date')?.invalid">Date is required.</mat-error>
+              </mat-form-field>
+            </div>
+            <div class="col-md-6">
+              <mat-form-field appearance="outline" class="w-100">
+                <mat-label>Appointment Time</mat-label>
+                <input matInput formControlName="time" placeholder="10:30 AM" required>
+                <mat-error *ngIf="appointmentForm.get('time')?.invalid">Please choose a time.</mat-error>
+              </mat-form-field>
+            </div>
+            <div class="col-md-6">
+              <mat-form-field appearance="outline" class="w-100">
+                <mat-label>Department</mat-label>
+                <mat-select formControlName="department" required>
+                  <mat-option *ngFor="let department of departments" [value]="department">{{ department }}</mat-option>
+                </mat-select>
+                <mat-error *ngIf="appointmentForm.get('department')?.invalid">Department is required.</mat-error>
+              </mat-form-field>
+            </div>
+            <div class="col-md-12">
+              <mat-form-field appearance="outline" class="w-100">
+                <mat-label>Doctor</mat-label>
+                <mat-select formControlName="doctor" required>
+                  <mat-option *ngFor="let doctor of doctors" [value]="doctor">{{ doctor }}</mat-option>
+                </mat-select>
+                <mat-error *ngIf="appointmentForm.get('doctor')?.invalid">Doctor selection is required.</mat-error>
+              </mat-form-field>
+            </div>
+            <div class="col-12">
+              <mat-form-field appearance="outline" class="w-100">
+                <mat-label>Message</mat-label>
+                <textarea matInput formControlName="message" rows="4" placeholder="How can we assist you?"></textarea>
+              </mat-form-field>
+            </div>
+            <div class="col-12 text-end">
+              <button mat-flat-button color="primary" type="submit">Submit Request</button>
+            </div>
+          </form>
+        </mat-card>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="glass-card appointment-image-card h-100 p-0 overflow-hidden">
+          <img [src]="heroImage" alt="Patient preparing for imaging" class="w-100" />
+          <div class="p-4">
+            <h4>Prepare for your visit</h4>
+            <p class="text-muted">Please bring your referral documents and insurance information. Our team is ready to assist with every step of your radiology appointment.</p>
+            <div class="d-flex flex-wrap gap-2 mt-3">
+              <span class="badge bg-primary-soft text-primary">Fast Check-in</span>
+              <span class="badge bg-secondary-soft text-secondary">Confirmed Support</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>

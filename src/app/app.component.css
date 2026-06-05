@@ -1,0 +1,7 @@
+.main-content {
+  min-height: calc(100vh - 8rem);
+}
+
+app-footer {
+  margin-top: auto;
+}

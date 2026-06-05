@@ -1,0 +1,23 @@
+.contact-card {
+  border-radius: 1.8rem;
+}
+
+.contact-card img {
+  width: 100%;
+  display: block;
+}
+
+.contact-details li {
+  color: #6B778C;
+  margin-bottom: 0.9rem;
+}
+
+.contact-hero {
+  padding-top: 3rem;
+}
+
+@media (max-width: 767px) {
+  .contact-card {
+    border-radius: 1.3rem;
+  }
+}

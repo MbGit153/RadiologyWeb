@@ -1,0 +1,21 @@
+.contact-card {
+  border-radius: 1.8rem;
+}
+
+.contact-details li {
+  color: #6B778C;
+  margin-bottom: 0.9rem;
+}
+
+.map-placeholder {
+  min-height: 180px;
+  background: linear-gradient(135deg, rgba(255, 169, 77, 0.08), rgba(30, 136, 229, 0.08));
+  display: grid;
+  place-items: center;
+  color: #1E88E5;
+  font-weight: 700;
+}
+
+.contact-hero {
+  padding-top: 3rem;
+}

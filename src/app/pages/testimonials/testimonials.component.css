@@ -1,0 +1,37 @@
+.testimonial-card {
+  border-radius: 1.6rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 35px rgba(15, 23, 42, 0.08);
+}
+
+.testimonial-avatar {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+}
+
+.testimonial-stats {
+  border-radius: 1.6rem;
+}
+
+.testimonial-stats .rating {
+  font-size: 1.4rem;
+}
+
+.rating {
+  font-size: 1.25rem;
+}
+
+.testimonials-hero {
+  padding-top: 3rem;
+}
+
+@media (max-width: 767px) {
+  .testimonial-stats {
+    margin-top: 1rem;
+  }
+}

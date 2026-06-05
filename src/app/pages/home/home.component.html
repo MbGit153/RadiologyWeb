@@ -1,0 +1,159 @@
+<section class="hero-section py-5 position-relative overflow-hidden">
+  <div class="hero-shape one"></div>
+  <div class="hero-shape two"></div>
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-6" data-aos="fade-right">
+        <span class="hero-badge text-primary">Premium Radiology Care</span>
+        <h1 class="display-5 fw-bold mt-4">Advanced Radiology &amp; Diagnostic Center</h1>
+        <p class="lead text-muted mt-3">Expert imaging services with modern equipment, rapid reporting, and compassionate care across every diagnostic journey.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a routerLink="/appointment" class="btn btn-primary btn-lg interactive-button">Book Appointment</a>
+          <a routerLink="/contact" class="btn btn-outline-primary btn-lg interactive-button">Contact Us</a>
+        </div>
+        <div class="row row-cols-1 row-cols-sm-2 gx-3 gy-3 mt-5">
+          <div class="col" *ngFor="let service of services">
+            <div class="glass-card p-3 h-100 d-flex align-items-start gap-3">
+              <span class="service-icon bg-primary-soft text-primary rounded-circle d-inline-flex align-items-center justify-content-center">
+                <span class="material-icons">{{ service.icon }}</span>
+              </span>
+              <div>
+                <h6 class="mb-1">{{ service.title }}</h6>
+                <p class="text-muted mb-0">{{ service.description }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="hero-figure rounded-4 overflow-hidden">
+          <img [src]="heroImage" alt="CT scanner in radiology suite" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why-choose py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-lg-5" data-aos="fade-right">
+        <span class="text-primary fw-semibold">Why Choose Us</span>
+        <h2 class="mt-3">Trusted radiology solutions with modern care and human compassion.</h2>
+        <p class="text-muted">Our center blends advanced imaging technology with patient-first support for fast, accurate diagnoses.</p>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <div class="row g-4">
+          <div class="col-md-6" *ngFor="let feature of features">
+            <div class="glass-card p-4 h-100 card-hover">
+              <h5>{{ feature.title }}</h5>
+              <p class="text-muted mb-0">{{ feature.description }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="statistics py-5">
+  <div class="container" data-aos="zoom-in">
+    <div class="row g-4 text-center">
+      <div class="col-sm-6 col-lg-3" *ngFor="let stat of stats">
+        <div class="glass-card p-4 card-hover">
+          <h3 class="mb-2 gradient-text">{{ stat.value }}</h3>
+          <p class="text-muted mb-0">{{ stat.label }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="featured-services py-5 bg-white">
+  <div class="container" data-aos="fade-up">
+    <div class="section-title text-center">
+      <span class="text-primary fw-semibold">Featured Services</span>
+      <h2>Comprehensive diagnostics for every patient need</h2>
+    </div>
+    <div class="row g-4 mt-4">
+      <div class="col-md-4" *ngFor="let service of services">
+        <div class="glass-card p-4 h-100 card-hover">
+          <h5>{{ service.title }}</h5>
+          <p class="text-muted">{{ service.description }}</p>
+          <a routerLink="/services" class="text-primary fw-semibold">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero-preview py-5 bg-light" data-aos="fade-up">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="glass-card p-4 h-100 card-hover">
+          <h4>Expert Radiologists &amp; Equipment</h4>
+          <p class="text-muted">Our radiology team combines decades of experience with the latest imaging technology for reliable results.</p>
+          <a routerLink="/doctors" class="btn btn-outline-primary mt-3">View Doctors</a>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <img [src]="heroPreviewImage" alt="Radiology imaging suite" class="rounded-4" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery-preview py-5">
+  <div class="container" data-aos="fade-up">
+    <div class="section-title text-center">
+      <span class="text-primary fw-semibold">Patient Experience</span>
+      <h2>Explore our center and imaging suites.</h2>
+    </div>
+    <div class="row g-4 mt-4">
+      <div class="col-md-4" *ngFor="let service of services">
+        <div class="glass-card p-4 h-100 card-hover">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="bg-primary-soft text-primary rounded-circle d-inline-flex align-items-center justify-content-center p-3">
+              <span class="material-icons">{{ service.icon }}</span>
+            </div>
+            <div>
+              <h6 class="mb-1">{{ service.title }}</h6>
+              <p class="text-muted mb-0">{{ service.description }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq-preview py-5 bg-light" data-aos="fade-up">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="glass-card p-4 card-hover">
+          <h4>Quick FAQ insights</h4>
+          <p class="text-muted">Explore how to prepare for scans, what to expect, and when to contact our care team.</p>
+          <a routerLink="/faq" class="btn btn-outline-primary mt-3">Explore FAQ</a>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="row g-3">
+          <div class="col-sm-6">
+            <div class="glass-card p-4 h-100 card-hover">
+              <h5>Imaging Prep</h5>
+              <p class="text-muted mb-0">Guidelines for a comfortable radiology experience.</p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="glass-card p-4 h-100 card-hover">
+              <h5>Report Timing</h5>
+              <p class="text-muted mb-0">Quick, analytical reports in a patient-friendly format.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
